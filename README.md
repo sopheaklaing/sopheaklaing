@@ -79,6 +79,7 @@ My engineering focus combines software development and infrastructure operations
 
 - Jenkins Pipeline
 - GitLab & GitLab CI/CD
+- Daily use of self-hosted GitLab and Jenkins for internal CI/CD workflows
 - GitHub Actions
 - Automated Build & Deployment
 - Docker Image Build & Push
@@ -139,8 +140,6 @@ My engineering focus combines software development and infrastructure operations
 <img width="70%" src="https://streak-stats.demolab.com?user=sopheaklaing&theme=tokyonight&hide_border=true" />
 
 </div>
-
-
 
 ## 🌐 Connect With Me
 
